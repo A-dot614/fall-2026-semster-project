@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#1b120d" />
+  <meta name="description" content="GPA Alchemy — an on-device AI oracle that brews your lifestyle signals into a GPA. Leptos CSR + ONNX Runtime Web. Nothing leaves your tab." />
+  <title>GPA Alchemy — on-device GPA oracle</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%98%95%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Outfit:wght@300..700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/styles-cb1a3023b6ecab14.css" integrity="sha384-b6q0rk+YSmyMswP5gTkU1FlMA4K3ZYT6esXc3lntHy/r3qYMytt/SIkjewQXq+3y"/>
+  
+
+  
+<script type="module">
+import init, * as bindings from '/grade_brew-ffba2d5a5bce05de.js';
+const wasm = await init({ module_or_path: '/grade_brew-4d895ad31501abba_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+<link rel="modulepreload" href="/grade_brew-ffba2d5a5bce05de.js" crossorigin="anonymous" integrity="sha384-gzYLawOhy9tbGgUOTYUe/PDYG0ymucHfKi0YTCzdaAIn5w68xJAFNo3Eh9fHxQW7"><link rel="preload" href="/grade_brew-4d895ad31501abba_bg.wasm" crossorigin="anonymous" integrity="sha384-0ePfPnA9jXB3aq7z8BSChCI5RnddGRO4yCSbvnlbFX04xX11PwBrgbVwFVvQkHy0" as="fetch" type="application/wasm"></head>
+<body>
+  <div id="boot">
+    <div class="boot-cup">☕</div>
+    <div class="boot-title">GPA Alchemy</div>
+    <div class="boot-bar"><span></span></div>
+    <div class="boot-note">Warming the percolator… loading WebAssembly.<br/>If this persists, your browser may lack WASM support — check the console.</div>
+  </div>
+  <noscript>
+    <div style="color:#f7e8d4;font-family:sans-serif;text-align:center;padding:4rem;">
+      GPA Alchemy runs entirely in your browser and needs JavaScript + WebAssembly.
+    </div>
+  </noscript>
+
+  <!-- ONNX Runtime Web (WASM backend). If this CDN is unreachable the app
+       detects it and gracefully switches to the built-in heuristic engine. -->
+  <script defer src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+</body>
+</html>
